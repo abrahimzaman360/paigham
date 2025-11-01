@@ -30,7 +30,7 @@ import {
   Bell,
   Shield,
 } from 'lucide-react';
-import { ConversationList, ConversationSearch } from './ConversationList';
+import { ConversationList, ConversationSearch } from '@/components';
 import { generateInitials } from '@/utils';
 import type { Conversation } from '@/types';
 

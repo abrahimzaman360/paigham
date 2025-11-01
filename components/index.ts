@@ -8,9 +8,6 @@ export * from './common';
 // Layout components
 export * from './layout';
 
-// Authentication components
-export * from './auth';
-
 // UI components (shadcn/ui - readonly)
 // These are the base UI components and should not be modified
 // Only import them when building custom components
