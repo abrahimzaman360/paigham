@@ -1,3 +1,5 @@
+'use client';
+
 import React, { memo, useEffect, useRef } from 'react';
 import { cn } from '@/utils';
 import type { Message } from '@/types';

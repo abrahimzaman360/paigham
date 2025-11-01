@@ -1,3 +1,5 @@
+'use client';
+
 import { useState, useEffect, useCallback, useRef } from 'react';
 import { EncryptionService } from '@/lib/encryption';
 import { useAuth } from '@/contexts';

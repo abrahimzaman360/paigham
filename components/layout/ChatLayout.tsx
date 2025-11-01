@@ -1,3 +1,5 @@
+'use client';
+
 import React, { memo, useState } from 'react';
 import { useAuth } from '@/contexts';
 import { cn } from '@/utils';

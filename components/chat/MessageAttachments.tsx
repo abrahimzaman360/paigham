@@ -1,3 +1,5 @@
+'use client';
+
 import React, { memo, useState } from 'react';
 import { cn, formatFileSize, isImageFile } from '@/utils';
 import { Button } from '@/components/ui/button';

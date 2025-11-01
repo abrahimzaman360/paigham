@@ -1,3 +1,5 @@
+'use client';
+
 // Re-export all custom hooks from the main hooks file
 export * from './main';
 

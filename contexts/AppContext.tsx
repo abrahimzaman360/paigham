@@ -1,3 +1,5 @@
+'use client';
+
 import React, { createContext, useContext, useReducer, useEffect, useCallback, memo } from 'react';
 import { useAuth } from '@/contexts';
 import type { 
